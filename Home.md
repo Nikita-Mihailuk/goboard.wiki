@@ -13,3 +13,7 @@
 # 5. Диаграмма компонентов
 
 ![image](https://github.com/user-attachments/assets/efe245b2-522e-4821-8cfa-b63eb8f10df5)
+
+# 6. Диаграмма последовательности
+
+![Диаграмма последовательности](https://github.com/user-attachments/assets/42820e55-d123-4a31-8855-ff9d1d0fd46f)
