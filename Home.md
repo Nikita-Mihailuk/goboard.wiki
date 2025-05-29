@@ -9,3 +9,7 @@
 # 4. Диаграмма классов
 
 ![image](https://github.com/user-attachments/assets/0dfd12b8-0aeb-40bb-bcbd-fe63a088cac5)
+
+# 5. Диаграмма компонентов
+
+![image](https://github.com/user-attachments/assets/efe245b2-522e-4821-8cfa-b63eb8f10df5)
