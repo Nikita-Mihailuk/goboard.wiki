@@ -4,4 +4,4 @@
 
 # 3. Диаграмма вариантов использования
 
-![image](https://github.com/user-attachments/assets/91eff687-ee37-4020-b9f4-898eed99ab7a)
+![image](https://github.com/user-attachments/assets/5c1eb1a1-4da0-459e-a5db-cd041929713e)
