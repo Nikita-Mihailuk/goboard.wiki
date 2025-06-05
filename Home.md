@@ -19,3 +19,5 @@
 ![Диаграмма последовательности](https://github.com/user-attachments/assets/42820e55-d123-4a31-8855-ff9d1d0fd46f)
 
 # 7. [Тестирование](Тестирование)
+
+# 8. [Руководство оператора.docx](https://drive.usercontent.google.com/download?id=1JZRIojILJ2coXlPpfjvUdnm4YoTUFArG&export=download&authuser=0&confirm=t&uuid=a4e7aa95-6dc3-4781-9624-11300767cc4d&at=ALoNOgmz0oXYpCFs8B4F6nVbFJzE:1749107505602)
