@@ -8,15 +8,15 @@
 
 # 4. Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/0dfd12b8-0aeb-40bb-bcbd-fe63a088cac5)
+![image](https://github.com/user-attachments/assets/46891ff5-4909-43cd-b3e0-f758bbec3dac)
 
 # 5. Диаграмма компонентов
 
-![image](https://github.com/user-attachments/assets/efe245b2-522e-4821-8cfa-b63eb8f10df5)
+![image](https://github.com/user-attachments/assets/3f710434-f327-4908-9cec-956d16f81c20)
 
 # 6. Диаграмма последовательности
 
-![Диаграмма последовательности](https://github.com/user-attachments/assets/42820e55-d123-4a31-8855-ff9d1d0fd46f)
+![Диаграмма последовательности](https://github.com/user-attachments/assets/b447990d-89f0-4973-8b9f-70de4ed21442)
 
 # 7. [Тестирование](Тестирование)
 
